@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic[email]
+python-jose[cryptography]
+passlib[bcrypt]
+tensorflow
+requests
+python-dotenv
+pandas
+numpy
+scikit-learn
+python-multipart
